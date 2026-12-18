@@ -32,16 +32,23 @@ export const siteConfig = {
     {
       name: "OrangeHRM test suite",
       description:
-        "662 manual test cases across 14 modules and a Page Object framework with about 64 critical-path specs. Logs in once and reuses the session; every test cleans up the records it creates.",
+        "662 manual test cases across 14 modules and a Page Object framework with 72 critical-path tests in 11 spec files. Logs in once and reuses the session; every test cleans up the records it creates. GitHub Actions type-checks every push and runs the full suite weekly.",
       link: "https://github.com/CTTDuy/orangehrm-playwright-ts-automation",
-      skills: ["Playwright", "TypeScript", "Allure"],
+      skills: ["Playwright", "TypeScript", "Allure", "GitHub Actions"],
     },
     {
       name: "Giá vàng",
       description:
-        "A gold-price tracker for five Vietnamese shops. A scheduled Python job collects prices into a sheet, and a static page reads it live and charts the last 7 and 90 days.",
+        "A gold-price tracker for seven Vietnamese shops. A scheduled Python job collects prices into a sheet, and a static page reads it live and charts the last 7 and 90 days.",
       link: "https://cttduy.github.io/gia-vang/",
       skills: ["Python", "Google Sheets", "GitHub Pages"],
+    },
+    {
+      name: "QA room",
+      description:
+        "A local page that shows a small team of AI coding sessions at work: who is busy or blocked, which questions wait for a decision, and the messages between them. Two designs over one data source, a scripted demo mode, standard-library Python only.",
+      link: "https://github.com/CTTDuy/qa-room",
+      skills: ["Python", "JavaScript", "AI agents"],
     },
     {
       name: "ISTQB có gì mới",
